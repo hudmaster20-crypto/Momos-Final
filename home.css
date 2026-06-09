@@ -1,0 +1,161 @@
+*
+{
+    margin: 0;
+    padding: 0;
+}
+
+body
+{
+    height: 100%;
+    width: 100%;
+    background-color: beige;
+}
+
+#mainWrapper
+{
+    height: 100%;
+    max-width: 1200px;
+    margin: 10px auto;
+}
+
+header
+{
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: white;
+    border-radius: 5px;
+    margin: 15px;
+}
+
+.logo
+{
+    height: 150px;
+}
+
+nav a
+{
+    color: black;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;   
+}
+
+main
+{
+    display: flex;
+    height: 600px;
+    margin: 15px;
+}
+
+aside
+{
+    width: 30%;
+    height: 100%;
+}
+
+#menuClick
+{
+    background-color: white;
+    border-radius: 5px;
+    padding: 20px;
+
+}
+
+article
+{
+    width: 90%;
+    height: 100%;
+}
+
+#hero
+{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+#menu
+{
+    flex-direction: row;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    justify-content: center;
+}
+
+article h1
+{
+    text-align: center;
+}
+
+#hero img
+{
+    height: 500px;
+    width: auto;
+    border: 10px;
+}
+
+#hero h1, #hero h3
+{
+    position: relative;
+}
+
+#menuItem
+{
+    height: 200px;
+    width: 150px;
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    padding: 5px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+#menuItem img
+{
+    height: auto;
+    width: auto;
+}
+
+.locoArt
+{
+    width: 100%;
+}
+.locoAside{
+    width: 0%;
+}
+
+#loco
+{
+    background-color: white;
+    margin: 0 auto;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 10px;
+    padding: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    border-radius: 10px;
+    width: 500px;
+    height: 500px;
+}
+
+.locoIMG
+{
+    height: 200px;
+    width: auto;
+}
+
+footer
+{
+    background-color: white;
+    text-align: center;
+    color: green;
+    border-radius: 5px;
+    margin: 15px;
+    height: 50px;
+}
